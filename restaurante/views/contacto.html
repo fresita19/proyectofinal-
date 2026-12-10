@@ -1,8 +1,97 @@
 <!DOCTYPE html>
 <html lang="es">
     <head>
-        <meta charset="UFT-8">
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>West Coast | California Diner</title>
+        <title>🍒 West Coast | Contacto</title>
         <link rel="stylesheet" href="../style.css">
     </head>
+
+    <body>
+
+        <!-- ENCABEZADO -->
+        <header>
+            <div class="logo">
+                <h1>🍒 WEST COAST</h1>
+                <p>CALIFORNIA DINER</p>
+
+                <!-- MENÚ DE NAVEGACIÓN -->
+                <nav>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="menu.html">Menú</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contacto.html" class="activo">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+
+            <!-- PORTADA -->
+            <section class="contacto-portada">
+                <h2>Get in Touch</h2>
+                <p>We would love to hear from you.</p>
+            </section>
+
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <section class="contacto-intro">
+                <h2>Contáctanos</h2>
+                <p>
+                    En West Coast nos encanta estar en contacto contigo.
+                    Si tienes alguna pregunta, comentario o sugerencia,
+                    será un gusto escucharte.
+                </p>
+            </section>
+
+            <!-- FORMULARIO -->
+            <section class="contacto-formulario">
+                <h2>Send us a Message</h2>
+
+                <form id="formulario-contacto">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre"
+                           placeholder="Escribe tu nombre" required>
+
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo"
+                           placeholder="ejemplo@correo.com" required>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje"
+                              placeholder="Escribe tu mensaje..."
+                              rows="5" required></textarea>
+
+                    <button type="submit">Enviar mensaje</button>
+
+                    <p id="respuesta-formulario"></p>
+                </form>
+            </section>
+
+            <!-- UBICACIÓN Y HORARIOS -->
+            <section class="contacto-info">
+                <h2>Find Us</h2>
+                <p>WEST COAST · CALIFORNIA DINER</p>
+                <p>Ubicación: California, Estados Unidos.</p>
+                <p>Horario: Lunes a domingo, 9:00 a.m. - 10:00 p.m.</p>
+            </section>
+
+            <!-- CIERRE -->
+            <section class="contacto-cierre">
+                <h2>See you soon!</h2>
+                <p>Good food. Good times. California vibes.</p>
+            </section>
+
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+            <p>&copy; 2026 WEST COAST - CALIFORNIA DINER</p>
+            <p>Todos los derechos reservados.</p>
+        </footer>
+
+        <script src="../js/script.js"></script>
+    </body>
+</html>
