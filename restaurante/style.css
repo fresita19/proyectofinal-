@@ -108,7 +108,7 @@ main {
     line-height: 1.7;
 }
 
-<!--BOTON PRINCIPAL-->
+/*BOTON PRINCIPAL*/
 
 .hero-content a {
     display: inline-block;
@@ -239,11 +239,7 @@ main > section.hero {
     object-fit: cover;
 }
 
-
-/* =================================
-   PÁGINA DEL MENÚ
-================================= */
-
+/*PÁGINA DEL MENÚ*/
 .menu-portada {
     background-color: #6B2937;
     padding: 65px 20px ;
@@ -791,5 +787,202 @@ nav a.activo {
 
     .contacto-formulario form {
         width: 90%;
+    }
+}
+
+/*ADAPTACIÓN PARA CELULARES*/
+@media (max-width: 600px) {
+
+    /* ENCABEZADO */
+    header {
+        padding: 25px 12px;
+    }
+
+    header h1 {
+        font-size: 34px;
+        letter-spacing: 5px;
+    }
+
+    header p {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    /* NAVEGACIÓN */
+    nav {
+        margin-top: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0 5px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    /* PORTADA PRINCIPAL */
+    main > section.hero {
+        height: 420px;
+    }
+
+    .hero-content {
+        width: 94%;
+    }
+
+    .hero-content h2 {
+        font-size: 36px;
+    }
+
+    .hero-content h3 {
+        font-size: 14px;
+        letter-spacing: 4px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    /* SECCIONES GENERALES */
+    section {
+        padding: 45px 18px;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    section p {
+        font-size: 15px;
+    }
+
+    section:first-child {
+        padding: 60px 18px;
+    }
+
+    section:first-child h2 {
+        font-size: 30px;
+    }
+
+    /* TARJETAS */
+    article {
+        width: 100%;
+        max-width: 330px;
+        margin: 12px auto;
+        display: block;
+    }
+
+    article img {
+        height: 210px;
+    }
+
+    .nosotros-esencia article {
+        width: 100%;
+        max-width: 330px;
+        margin: 12px auto;
+    }
+
+    /* MENÚ */
+    .menu-portada {
+        padding: 50px 15px;
+    }
+
+    .menu-portada h2 {
+        font-size: 32px;
+        letter-spacing: 4px;
+    }
+
+    .menu-portada p {
+        font-size: 15px;
+    }
+
+    .menu-seccion {
+        padding: 35px 12px;
+    }
+
+    .menu-contenedor {
+        gap: 20px;
+    }
+
+    .menu-producto {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    /* NOSOTROS */
+    .nosotros-portada h2 {
+        font-size: 35px;
+    }
+
+    .nosotros-portada p {
+        font-size: 16px;
+    }
+
+    .nosotros-historia,
+    .nosotros-esencia {
+        padding: 40px 18px;
+    }
+
+    .nosotros-especial {
+        flex-direction: column;
+        padding: 40px 18px;
+        gap: 25px;
+    }
+
+    .especial-imagen,
+    .especial-texto {
+        width: 100%;
+    }
+
+    .especial-imagen img {
+        height: 240px;
+    }
+
+    /* GALERÍA */
+    .galeria-portada h2,
+    .contacto-portada h2 {
+        font-size: 34px;
+    }
+
+    .galeria-portada,
+    .contacto-portada {
+        height: 280px;
+        padding: 20px;
+    }
+
+    .galeria-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .galeria-grid img {
+        height: 230px;
+    }
+
+    /* CONTACTO */
+    .contacto-intro {
+        padding: 40px 20px;
+    }
+
+    .contacto-formulario {
+        padding: 40px 15px;
+    }
+
+    .contacto-formulario form {
+        width: 100%;
+    }
+
+    .contacto-cierre h2,
+    .nosotros-cierre h2 {
+        font-size: 27px;
+    }
+
+    /* PIE DE PÁGINA */
+    footer {
+        padding: 25px 12px;
     }
 }
